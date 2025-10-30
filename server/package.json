@@ -1,0 +1,58 @@
+{
+  "name": "sari-laro-server",
+  "version": "1.0.0",
+  "description": "Backend server for Sari-Saring Laro traditional Filipino games platform",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:migrate": "prisma migrate dev",
+    "db:studio": "prisma studio",
+    "db:seed": "node src/seeders/seed.js",
+    "db:seed:advanced": "node src/seeders/advancedSeed.js",
+    "db:reset": "node src/seeders/resetSeed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.17.1",
+    "bcryptjs": "^2.4.3",
+    "compression": "^1.7.4",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.1",
+    "express-mongo-sanitize": "^2.2.0",
+    "express-rate-limit": "^7.5.1",
+    "express-session": "^1.18.2",
+    "express-slow-down": "^2.1.0",
+    "express-validator": "^7.2.0",
+    "firebase-admin": "^13.5.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.1",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.5",
+    "nodemailer": "^6.9.16",
+    "openai": "^4.68.3",
+    "prisma": "^6.17.1",
+    "socket.io": "^4.7.5",
+    "validator": "^13.12.0",
+    "winston": "^3.17.0",
+    "xss": "^1.0.15"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "keywords": [
+    "filipino",
+    "traditional-games",
+    "tumbang-preso",
+    "patintero",
+    "luksong-baka",
+    "gaming-platform"
+  ],
+  "author": "Sari-Saring Laro Team",
+  "license": "MIT"
+}
